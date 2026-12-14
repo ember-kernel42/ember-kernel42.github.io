@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>波涛影视_波涛影视官网_影视文化内容制作与发行</title>
+<meta name="description" content="波涛影视官网，聚焦影视内容策划、拍摄制作与发行，提供波涛影视作品解析、幕后纪事、专题片单与观影资讯。">
+<meta name="keywords" content="波涛影视,波涛影视官网,影视内容制作,影视发行,影视作品">
+<meta name="theme-color" content="#123a4b">
+<link rel="canonical" href="https://www.botaoyingshi.example/">
+<style>
+  :root{
+    --ink:#12232b;
+    --ink-2:#3d5561;
+    --muted:#6c828d;
+    --paper:#f5f9fa;
+    --surface:#ffffff;
+    --primary:#0f7b8a;
+    --primary-dark:#0a5560;
+    --primary-soft:#dff1f3;
+    --accent:#e07042;
+    --accent-soft:#fdece3;
+    --line:rgba(18,35,43,.12);
+    --shadow:0 10px 30px rgba(15,60,70,.09);
+    --radius:16px;
+    --radius-sm:10px;
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:1rem;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--primary-dark);text-decoration:none}
+  a:hover{color:var(--accent)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+  h1{font-size:clamp(1.75rem,4.2vw,2.9rem);font-weight:800}
+  h2{font-size:clamp(1.35rem,2.6vw,2rem);font-weight:800}
+  h3{font-size:clamp(1.05rem,1.6vw,1.25rem);font-weight:700}
+  p{margin:0 0 1em}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.22em;
+    color:var(--primary);font-weight:700;text-transform:uppercase;
+    margin-bottom:.5rem;
+  }
+  .lead{font-size:1.05rem;color:var(--ink-2)}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;
+    padding:.7rem 1.35rem;border-radius:999px;border:1px solid transparent;
+    background:var(--primary);color:#fff;font-weight:700;font-size:.95rem;
+    cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn:hover{background:var(--primary-dark);color:#fff;transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,123,138,.28)}
+  .btn:active{transform:translateY(0)}
+  .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn.ghost:hover{background:#fff;color:var(--primary-dark);border-color:var(--primary)}
+  .btn.small{padding:.45rem 1rem;font-size:.85rem}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(245,249,250,.9);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;gap:1rem;min-height:68px}
+  .logo{
+    font-size:1.3rem;font-weight:900;letter-spacing:.06em;color:var(--ink);
+    display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  }
+  .logo .dot{
+    width:26px;height:26px;border-radius:8px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--primary),#2aa7a0 55%,var(--accent));
+    box-shadow:inset 0 0 0 3px rgba(255,255,255,.35);
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}
+  nav.main a{font-size:.95rem;font-weight:600;color:var(--ink-2);padding:.3rem 0;position:relative}
+  nav.main a::after{
+    content:"";position:absolute;left:0;right:100%;bottom:-2px;height:2px;
+    background:var(--accent);transition:right .22s ease;
+  }
+  nav.main a:hover,nav.main a:focus-visible{color:var(--primary-dark)}
+  nav.main a:hover::after,nav.main a:focus-visible::after{right:0}
+  .nav-toggle{
+    display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+    border-radius:10px;padding:.45rem .7rem;font-size:1.15rem;cursor:pointer;color:var(--ink);
+  }
+  .nav-toggle[aria-expanded="true"]{background:var(--primary-soft);border-color:var(--primary)}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;padding:clamp(2.5rem,6vw,5rem) 0 clamp(2rem,4vw,3.5rem)}
+  .hero::before{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:
+      radial-gradient(60% 70% at 88% 12%,rgba(224,112,66,.16),transparent 62%),
+      radial-gradient(55% 60% at 8% 20%,rgba(15,123,138,.20),transparent 60%),
+      linear-gradient(180deg,#eef7f8,#f5f9fa 70%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  .hero h1 span{color:var(--primary-dark)}
+  .hero .stat-row{display:flex;flex-wrap:wrap;gap:1.6rem;margin:1.6rem 0 1.6rem}
+  .stat strong{display:block;font-size:1.6rem;color:var(--primary-dark);line-height:1.2}
+  .stat span{font-size:.85rem;color:var(--muted)}
+  .hero-art{
+    border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+    border:1px solid rgba(255,255,255,.7);background:#fff;
+  }
+  .hero-art img{aspect-ratio:4/3;object-fit:cover}
+  .hero-art figcaption{font-size:.82rem;color:var(--muted);padding:.7rem 1rem;background:#fff}
+
+  /* sections */
+  section.block{padding:clamp(2.6rem,5vw,4.4rem) 0}
+  section.block.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .section-head{max-width:64ch;margin-bottom:2rem}
+  .section-head h2{margin-bottom:.4rem}
+  .section-head p{color:var(--ink-2);margin-bottom:0}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(15,123,138,.35)}
+  .card .thumb{aspect-ratio:16/10;overflow:hidden;background:#dff1f3}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover .thumb img{transform:scale(1.06)}
+  .card .body{padding:1.15rem 1.2rem 1.35rem;display:flex;flex-direction:column;flex:1}
+  .card .body p{color:var(--ink-2);font-size:.94rem}
+  .tag{
+    display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.05em;
+    background:var(--primary-soft);color:var(--primary-dark);
+    padding:.18rem .65rem;border-radius:999px;margin-bottom:.6rem;
+  }
+  .card .meta{margin-top:auto;display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.82rem;color:var(--muted);padding-top:.8rem}
+  .like{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    font-size:.8rem;font-weight:700;color:var(--ink-2);padding:.28rem .8rem;cursor:pointer;
+    transition:background .18s ease,color .18s ease,border-color .18s ease;
+  }
+  .like:hover{border-color:var(--accent);color:var(--accent)}
+  .like.on{background:var(--accent-soft);border-color:var(--accent);color:#b34a22}
+  .fav{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    font-size:.8rem;font-weight:700;color:var(--ink-2);padding:.28rem .8rem;cursor:pointer;
+    transition:background .18s ease,color .18s ease,border-color .18s ease;
+  }
+  .fav:hover{border-color:var(--primary);color:var(--primary-dark)}
+  .fav.on{background:var(--primary);border-color:var(--primary);color:#fff}
+
+  /* filter */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.35rem 1rem;font-size:.86rem;font-weight:600;color:var(--ink-2);
+    cursor:pointer;transition:all .18s ease;
+  }
+  .chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+  .chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+  .search{
+    margin-left:auto;display:flex;gap:.5rem;align-items:center;
+  }
+  .search input{
+    border:1px solid var(--line);border-radius:999px;padding:.45rem .95rem;
+    font-size:.9rem;min-width:190px;background:#fff;color:var(--ink);
+  }
+  .search input:focus{outline:2px solid var(--primary);outline-offset:1px;border-color:var(--primary)}
+  .empty{
+    display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem;
+  }
+  .empty.show{display:block}
+
+  /* timeline */
+  .timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+  .timeline li{
+    display:grid;grid-template-columns:96px 1fr;gap:1rem;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+    padding:1rem 1.2rem;
+  }
+  .timeline .year{font-weight:800;color:var(--primary-dark);font-size:1.05rem}
+  .timeline p{margin:0;font-size:.94rem;color:var(--ink-2)}
+
+  /* faq */
+  .faq{display:grid;gap:.75rem}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+    padding:.2rem 1.1rem;transition:border-color .2s ease;
+  }
+  details[open]{border-color:rgba(15,123,138,.45);box-shadow:0 6px 18px rgba(15,60,70,.06)}
+  summary{
+    cursor:pointer;font-weight:700;padding:.8rem 0;list-style:none;
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.98rem;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:1.2rem;color:var(--primary);font-weight:700;transition:transform .2s ease}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--ink-2);font-size:.93rem;padding-bottom:.6rem;margin:0}
+
+  /* author / quote */
+  .author{
+    display:flex;gap:1.1rem;align-items:center;background:#fff;border:1px solid var(--line);
+    border-radius:var(--radius);padding:1.1rem 1.25rem;margin-top:1.4rem;flex-wrap:wrap;
+  }
+  .author img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+  .author .info{flex:1;min-width:180px}
+  .author .info strong{display:block}
+  .author .info span{font-size:.86rem;color:var(--muted)}
+
+  /* cta band */
+  .cta-band{
+    background:linear-gradient(120deg,#0a5560,#0f7b8a 60%,#1c9a94);
+    color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);
+    display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between;
+  }
+  .cta-band h2{color:#fff;margin-bottom:.35rem}
+  .cta-band p{color:#d6eff1;margin:0;max-width:52ch}
+  .cta-band .btn{background:#fff;color:var(--primary-dark)}
+  .cta-band .btn:hover{background:#dff1f3;color:var(--primary-dark)}
+
+  /* footer */
+  footer.site{background:#0e2530;color:#c3d6dc;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:1rem}
+  footer.site a{color:#9fd3d8}
+  footer.site a:hover{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  .foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+  .foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.1rem;
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#8fa9b2;
+  }
+
+  /* floating */
+  .totop{
+    position:fixed;right:1rem;bottom:1.2rem;z-index:70;
+    width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--primary);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+    opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s ease;
+  }
+  .totop.show{opacity:1;visibility:visible;transform:translateY(0)}
+  .totop:hover{background:var(--primary-dark)}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,14px);
+    background:#0e2530;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.88rem;z-index:90;opacity:0;visibility:hidden;transition:all .25s ease;
+    box-shadow:0 10px 26px rgba(0,0,0,.22);max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+  .modal{
+    position:fixed;inset:0;z-index:100;background:rgba(9,26,33,.55);
+    display:none;align-items:center;justify-content:center;padding:1.2rem;
+  }
+  .modal.show{display:flex}
+  .modal-box{
+    background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+    padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28);max-height:88vh;overflow:auto;
+  }
+  .modal-box h3{margin-bottom:.5rem}
+  .modal-box p{font-size:.93rem;color:var(--ink-2)}
+  .modal-close{float:right;border:none;background:var(--primary-soft);color:var(--primary-dark);
+    border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:1rem;font-weight:700}
+  .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-art{order:-1}
+  }
+  @media (max-width:768px){
+    .navbar{min-height:60px}
+    .nav-toggle{display:inline-flex}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 12px 24px rgba(15,60,70,.10);
+      display:none;padding:.5rem 1.25rem 1rem;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.1rem}
+    nav.main a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line)}
+    nav.main li:last-child a{border-bottom:none}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .search{margin-left:0;width:100%}
+    .search input{flex:1;min-width:0}
+    .toolbar{gap:.5rem}
+    .timeline li{grid-template-columns:1fr;gap:.2rem}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"波涛影视",
+  "alternateName":"波涛影视官网",
+  "url":"https://www.botaoyingshi.example/",
+  "logo":"https://www.botaoyingshi.example/logo.png",
+  "description":"波涛影视是一支专注影视内容策划、拍摄制作与发行的团队，持续输出纪录片、专题片与短剧内容。",
+  "foundingDate":"2016",
+  "areaServed":"中国大陆",
+  "knowsAbout":["影视内容策划","影视制作","影视发行","纪录片","专题片"],
+  "sameAs":[
+    "https://weibo.com/botaoyingshi",
+    "https://www.douyin.com/botaoyingshi"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"波涛影视",
+  "url":"https://www.botaoyingshi.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.botaoyingshi.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="波涛影视 首页"><span class="dot" aria-hidden="true"></span>波涛影视</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#works">作品片单</a></li>
+        <li><a href="#craft">制作工艺</a></li>
+        <li><a href="#news">幕后纪事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">影视内容 · 制作 · 发行</span>
+        <h1>波涛影视：把<span>真实的故事</span>拍成能被看见的光</h1>
+        <p class="lead">波涛影视自 2016 年起专注影视内容策划、拍摄与发行，以纪录片、品牌专题片和竖屏短剧三条产品线并行推进。我们相信好内容来自扎实的前期调研，而不是临场的灵感迸发——每一部波涛影视出品的作品，都从一份完整的田野笔记开始。</p>
+        <div class="stat-row">
+          <div class="stat"><strong>126</strong><span>累计出品项目</span></div>
+          <div class="stat"><strong>4.2亿</strong><span>全网内容播放量</span></div>
+          <div class="stat"><strong>18</strong><span>合作播出平台</span></div>
+          <div class="stat"><strong>9</strong><span>行业内容奖项</span></div>
+        </div>
+        <p>
+          <a class="btn" href="#works">查看作品片单</a>
+          <a class="btn ghost" href="#craft">了解制作流程</a>
+        </p>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1100&q=70" alt="波涛影视摄制组在片场调试摄影机与灯光设备，准备拍摄现场画面" loading="eager" width="1100" height="825">
+        <figcaption>波涛影视摄制组在户外片场进行布光调试，2026 年秋冬拍摄季现场记录。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block alt" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌简介</span>
+        <h2>波涛影视是谁：一支把调研放在第一位的制作团队</h2>
+        <p>从三个人、一台机器起步，到如今覆盖策划、摄制、后期、发行的完整链路，波涛影视始终守在内容最本的一环——讲故事的能力。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3>从海边小城出发的内容基因</h3>
+          <p>波涛影视的名字来自创立团队最初的工作室：一间朝海的旧仓库。潮水的节奏教会我们，好的影像从来不是一次性的爆发，而是反复推敲后的稳定推进。因此我们形成了“先调研、再开拍”的工作习惯，一个项目在开机之前，剧本与调研笔记的厚度往往超过拍摄日程表。</p>
+          <p>这种节奏让波涛影视的项目平均拍摄周期比行业常规长三成，但返工率始终维持在极低水平。我们为纪录片行业输送了十余位剪辑与摄影，也在短剧这条新赛道上，把纪录片式的观察方法带进了竖屏叙事。</p>
+          <h3>三条并行的产品线</h3>
+          <p>第一条是人文与自然类纪录片，负责承载波涛影视的表达野心；第二条是品牌与企业专题片，为需要讲清价值的组织提供影像方案；第三条是竖屏短剧与微综艺，面向移动端观众做节奏更快的叙事实验。三线之间并不割裂，短剧积累的剪辑经验反哺纪录片节奏，纪录片沉淀的采访方法又被用到品牌专题片的人物塑造中。</p>
+          <p>2026 年，波涛影视在上述三条线上完成了 34 个项目交付，其中 7 个项目与地方文化机构联合出品，4 个项目进入国际影展的短片单元。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=70" alt="波涛影视的导演在会议室与团队成员讨论纪录片的采访提纲与分镜脚本" loading="lazy" width="900" height="675" style="border-radius:16px;box-shadow:var(--shadow)">
+          <div class="author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="波涛影视内容总监林砚的肖像，负责纪录片方向的选题策划与终审" loading="lazy" width="200" height="200">
+            <div class="info">
+              <strong>林砚 · 内容总监</strong>
+              <span>主持波涛影视纪录片线九年，代表作《潮间带》《南岸的十二个月》。</span>
+            </div>
+            <button class="btn small ghost" type="button" data-modal="authorModal">合伙人信息</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">作品片单</span>
+        <h2>波涛影视作品片单：按类型筛选你想看的项目</h2>
+        <p>下方片单收录波涛影视近三年主控出品的内容。可用类型标签筛选，也可以在搜索框输入片名或题材关键词做即时过滤。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="作品筛选工具栏">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="doc" aria-pressed="false">纪录片</button>
+        <button class="chip" type="button" data-filter="brand" aria-pressed="false">品牌专题</button>
+        <button class="chip" type="button" data-filter="short" aria-pressed="false">竖屏短剧</button>
+        <label class="search">
+          <span class="visually-hidden" style="position:absolute;left:-9999px">搜索作品</span>
+          <input id="workSearch" type="search" placeholder="搜索片名 / 题材，如 海岸" aria-label="搜索作品片名或题材">
+          <button class="btn small" type="button" id="searchBtn">筛选</button>
+        </label>
+      </div>
+
+      <div class="grid-3" id="workGrid">
+        <article class="card" data-cat="doc" data-title="潮间带 海岸 纪录片" data-keyword="海岸">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="纪录片《潮间带》拍摄的海岸滩涂与退潮水面，波涛影视摄制组长期跟拍的海岸线场景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">纪录片 · 6 集</span>
+            <h3>潮间带</h3>
+            <p>波涛影视耗时 22 个月跟拍的海岸线纪录片，从退潮时的滩涂生态讲到沿海渔村的生计变迁，用固定机位与长镜头还原潮汐的时间感。</p>
+            <div class="meta">
+              <span>2025 · 人文自然</span>
+              <button class="like" type="button" aria-pressed="false">赞 <b>328</b></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-title="南岸的十二个月 城市 专题片" data-keyword="城市">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="城市专题片《南岸的十二个月》中的街区夜景，波涛影视以四季为线索记录城市更新" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">品牌专题 · 一集</span>
+            <h3>南岸的十二个月</h3>
+            <p>波涛影视为城市更新项目拍摄的年度专题片，以十二个月的节气为章节，把规划图纸翻译成居民能感知的日常画面。</p>
+            <div class="meta">
+              <span>2026 · 城市影像</span>
+              <button class="like" type="button" aria-pressed="false">赞 <b>214</b></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="short" data-title="凌晨三点的修表铺 短剧 手艺" data-keyword="手艺">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=70" alt="竖屏短剧《凌晨三点的修表铺》中柜台与台灯的画面，波涛影视用竖屏特写呈现手艺细节" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">竖屏短剧 · 24 集</span>
+            <h3>凌晨三点的修表铺</h3>
+            <p>波涛影视短剧线的代表作，每集不超过 90 秒，用极近距离的特写让齿轮与镊子成为主角，讲述一位夜间匠人的二十四段日常。</p>
+            <div class="meta">
+              <span>2026 · 手艺日常</span>
+              <button class="like" type="button" aria-pressed="false">赞 <b>512</b></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-title="山线 铁路 交通纪录片" data-keyword="铁路">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=800&q=70" alt="纪录片《山线》中穿行山区的铁路线路景观，波涛影视记录沿线小站工作人员的日常" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">纪录片 · 4 集</span>
+            <h3>山线</h3>
+            <p>沿着一条运营了六十年的山区铁路线，波涛影视记录了四位站务员与一列慢车的往复。片中大量使用车窗视角的固定画幅，强调时间的位移。</p>
+            <div class="meta">
+              <span>2025 · 交通人文</span>
+              <button class="like" type="button" aria-pressed="false">赞 <b>186</b></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-title="发酵的时间 食品 品牌专题" data-keyword="食品">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="品牌专题片《发酵的时间》中的食品工坊场景，波涛影视拍摄发酵工艺的全过程" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">品牌专题 · 三集</span>
+            <h3>发酵的时间</h3>
+            <p>波涛影视为传统食品工坊制作的三集专题，用延时摄影记录发酵罐中的微生物活动，再把镜头交还给老师傅的手，形成时间与手艺的双重叙事。</p>
+            <div class="meta">
+              <span>2024 · 食品工艺</span>
+              <button class="like" type="button" aria-pressed="false">赞 <b>157</b></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="short" data-title="合租日记 短剧 都市" data-keyword="都市">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=70" alt="竖屏短剧《合租日记》中的公寓客厅画面，波涛影视以轻喜剧方式呈现都市青年合租生活" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">竖屏短剧 · 36 集</span>
+            <h3>合租日记</h3>
+            <p>波涛影视在都市轻喜剧方向的一次尝试，全部戏份发生在一套三居室内，以手机竖屏构图重新设计演员走位，让对话密度与节奏同时提升。</p>
+            <div class="meta">
+              <span>2026 · 都市生活</span>
+              <button class="like" type="button" aria-pressed="false">赞 <b>463</b></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="workEmpty">没有找到匹配的作品，试试更换关键词，或点击“全部”查看完整片单。</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="craft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">制作工艺</span>
+        <h2>波涛影视的制作方法：把不确定的现场变成可交付的片单</h2>
+        <p>影视制作最怕的是“拍到一半才发现方向不对”。波涛影视用五个阶段把风险前移，让每一次开机都有清晰的目标与可验证的标准。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <span class="year">01 调研</span>
+          <p><strong>田野笔记先行。</strong>波涛影视在立项阶段投入总预算的 12% 用于调研，包括人物访谈录音整理、场地踩点、历史资料比对。调研报告需回答三个问题：故事的核心冲突是什么、哪些画面不可替代、如何证明结论可信。</p>
+        </li>
+        <li>
+          <span class="year">02 剧本</span>
+          <p><strong>分镜与访谈提纲双轨推进。</strong>纪录片线以访谈提纲为主、分镜为辅；专题片与短剧线则以分镜为骨架。波涛影视的剧本会在内部进行两轮朗读会，朗读会只做一件事：检验台词与解说词是否在人耳中成立。</p>
+        </li>
+        <li>
+          <span class="year">03 摄制</span>
+          <p><strong>双机位常备，声音优先。</strong>波涛影视坚持声音组独立建制的做法，同期录音使用主备两套方案。摄影上优先采用自然光与轻量化设备，减少对拍摄对象的干扰，尤其是纪实题材。</p>
+        </li>
+        <li>
+          <span class="year">04 后期</span>
+          <p><strong>剪辑台前的三版法则。</strong>每个项目至少输出三版粗剪：叙事版、情绪版、竖屏版。三版并行比对后再定终剪方向，这一流程让波涛影视的成片节奏在长视频与短视频两种观看情境中都能成立。</p>
+        </li>
+        <li>
+          <span class="year">05 发行</span>
+          <p><strong>先做过审清单，再谈上线节奏。</strong>波涛影视发行团队会在交付前完成内容合规清单核对，并依据平台特性重新压缩与调色，同一部作品在电视端与移动端呈现出的影调保持一致。</p>
+        </li>
+      </ol>
+
+      <div class="grid-2" style="margin-top:1.8rem">
+        <div class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="波涛影视后期机房中，剪辑师在多屏工作站上比对三种版本的粗剪画面" loading="lazy" width="900" height="560"></div>
+          <div class="body">
+            <span class="tag">后期机房</span>
+            <h3>三版粗剪的比对机制</h3>
+            <p>在波涛影视的后期机房，一块屏幕永远是三种版本的并列视图。剪辑师需要解释每一处镜头取舍的理由，而不是凭感觉下剪。这套机制让修改意见更集中，也让客户沟通的成本显著下降。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="波涛影视外景摄制组在自然环境中选择机位，强调轻量化设备与自然光的运用" loading="lazy" width="900" height="560"></div>
+          <div class="body">
+            <span class="tag">外景摄制</span>
+            <h3>轻量化，是为了不打扰</h3>
+            <p>纪实拍摄中，设备的重量直接决定人物是否自然。波涛影视的外景包里长期只有两台机身、三支镜头和一套无线录音，剩下的空间留给电池与雨具。设备越轻，被拍摄的人越容易忘记镜头的存在。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">幕后纪事</span>
+        <h2>波涛影视近期资讯与拍摄季动态</h2>
+        <p>来自项目现场的消息、进度通报与团队观点，记录波涛影视 2026 年秋冬拍摄季的推进节奏。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="波涛影视团队在会议室内进行新一季纪录片选题会的现场照片" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">团队动态</span>
+            <h3>2027 年纪录片选题会完成</h3>
+            <p>波涛影视在十一月完成新一季选题会，从 41 份提案中选出 6 个进入调研阶段，题材覆盖海岸生态、传统手工业与城市记忆三个方向。选题会持续两天，最终投票权重中调研可行性占四成。</p>
+            <div class="meta"><span>2026/11</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="波涛影视竖屏短剧拍摄现场的监视器画面，显示竖构图与演员走位" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">项目动态</span>
+            <h3>竖屏短剧《合租日记》第二季开机</h3>
+            <p>第二季延续单场景拍摄的方式，但团队重新设计了灯光方案，用色温变化替代场景切换来区分时间段。全季 36 集预计在 2027 年一季度完成交付。</p>
+            <div class="meta"><span>2026/10</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=70" alt="波涛影视主办的影像工作坊现场，学员围坐观看纪录片片段并做笔记" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">行业交流</span>
+            <h3>波涛影视影像工作坊第九期结课</h3>
+            <p>本期工作坊以“采访如何变成画面”为主题，围绕波涛影视《潮间带》的调研素材展开拆解。学员在四天时间里完成了从提纲编写到五分钟成片剪辑的完整练习。</p>
+            <div class="meta"><span>2026/09</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="author">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="波涛影视制片人周彻的肖像，负责项目排期与发行资源协调" loading="lazy" width="200" height="200">
+        <div class="info">
+          <strong>周彻 · 制片人</strong>
+          <span>负责波涛影视项目排期与发行资源协调，主导《山线》《发酵的时间》等项目落地。</span>
+        </div>
+        <button class="btn small ghost" type="button" data-modal="authorModal2">制片人信息</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于波涛影视合作与作品的常见疑问</h2>
+        <p>以下是合作方与观众最常提出的问题，点击任意条目即可展开查看回答。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>波涛影视可以承接哪些类型的影视制作项目？</summary>
+          <p>波涛影视目前承接纪录片、品牌与企业专题片、竖屏短剧三类主控项目，同时接受剧本打磨、后期剪辑与调色等单项委托。若项目涉及跨类型的内容，团队会在前期评估阶段给出拆分为多个交付物的建议，以避免预算与周期上的冲突。</p>
+        </details>
+        <details>
+          <summary>一个专题片的完整制作周期通常需要多久？</summary>
+          <p>从立项到交付，品牌专题片通常需要 8 至 12 周，其中调研与访谈占三周左右，拍摄集中在一周到两周，后期剪辑与调色约四周。纪录片周期则完全由题材决定，波涛影视近三年纪录片项目的平均周期是 14 个月。</p>
+        </details>
+        <details>
+          <summary>波涛影视的作品在哪些平台可以观看到？</summary>
+          <p>纪录片与专题片主要与电视端和长视频平台合作播出，竖屏短剧则在主流短视频平台上线。部分纪录片会单独制作海外版本，配上英文字幕用于影展与文化交流放映。具体上线时间与合作平台，可以在各作品条目下的项目动态中查询。</p>
+        </details>
+        <details>
+          <summary>合作方需要提供哪些前期资料？</summary>
+          <p>建议准备三类材料：一是项目背景说明，包括目标受众与希望传达的核心信息；二是可用的场地与人物资源清单；三是过往的视觉物料，便于团队判断影调方向。波涛影视会在收到材料后三个工作日内给出初步方案与预算区间。</p>
+        </details>
+        <details>
+          <summary>竖屏短剧的拍摄与横屏项目有什么本质区别？</summary>
+          <p>最大的区别在构图与节奏。波涛影视的竖屏项目会把演员走位压缩在纵向画框内，视觉信息更依赖中近景与特写；剪辑上每集必须在前三秒给出一个明确的钩子。团队在拍摄前会用手机实拍一段测试片段，确认真实的观看效果后再定拍摄方案。</p>
+        </details>
+        <details>
+          <summary>如何参与波涛影视的影像工作坊？</summary>
+          <p>工作坊每年举办三至四期，面向影视从业者与影像爱好者开放。报名时需提交一份简短的创作计划或已有作品片段，团队会据此安排分组。最新一期的招生信息会在品牌动态栏目公布，名额通常在三周内报满。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>有想拍下来的故事？和波涛影视聊聊</h2>
+          <p>无论是纪录片选题、品牌专题片还是竖屏短剧，都欢迎把项目背景发给我们。团队会在三个工作日内回复初步想法与预算区间。</p>
+        </div>
+        <div>
+          <button class="btn" type="button" data-modal="contactModal">提交合作意向</button>
+          <button class="btn ghost" type="button" id="copyLink" style="color:#fff;border-color:rgba(255,255,255,.5)">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>波涛影视</h3>
+        <p style="font-size:.9rem;line-height:1.8">波涛影视是一支专注影视内容策划、拍摄制作与发行的团队，以纪录片、品牌专题片和竖屏短剧三条产品线，持续输出有依据、有温度、可验证的影像内容。</p>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#works">纪录片片单</a></li>
+          <li><a href="#works">品牌专题片</a></li>
+          <li><a href="#works">竖屏短剧</a></li>
+          <li><a href="#craft">制作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>团队信息</h3>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#news">幕后纪事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作联系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系渠道</h3>
+        <ul>
+          <li>合作邮箱：hello@botaoyingshi.example</li>
+          <li>工作日：09:30 – 18:30</li>
+          <li>地址：东岸创意园 B 座 4 层</li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2016–2026 波涛影视 版权所有</span>
+      <span>影视内容策划 · 拍摄制作 · 发行</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭弹窗">×</button>
+    <h3 id="authorModalTitle">波涛影视合伙人信息</h3>
+    <p>林砚，内容总监，主持波涛影视纪录片线九年。早年从事文字记者工作，后转入影像创作，擅长以长期的田野调研支撑叙事结构。代表作包括海岸题材纪录片《潮间带》与城市影像《南岸的十二个月》。</p>
+    <p>她坚持的一条原则是：采访提纲不是问题清单，而是对拍摄对象生活节奏的提前理解。因此波涛影视的纪录片项目在开机前，团队通常会用两周时间只做一件事——在拍摄对象的日常里安静待着。</p>
+    <div class="modal-actions">
+      <button class="btn small ghost" type="button" data-close>关闭</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="authorModal2" role="dialog" aria-modal="true" aria-labelledby="authorModal2Title">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭弹窗">×</button>
+    <h3 id="authorModal2Title">波涛影视制片人信息</h3>
+    <p>周彻，制片人，负责波涛影视的项目排期与发行资源协调。他将制作流程拆解为可验证的节点，让调研、摄制、后期与发行之间的交接有据可依。主导落地的项目包括《山线》与《发酵的时间》。</p>
+    <p>在他推动下，波涛影视建立了双机位与主备录音成为默认配置的摄制标准，并把成片交付前的合规清单固定为发行流程的必经环节。</p>
+    <div class="modal-actions">
+      <button class="btn small ghost" type="button" data-close>关闭</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭弹窗">×</button>
+    <h3 id="contactModalTitle">提交合作意向</h3>
+    <p>请将项目背景、期望交付物与大致时间窗口发送至合作邮箱，或在本页留下联系方式，波涛影视会在三个工作日内回复初步方案。</p>
+    <p>合作邮箱：hello@botaoyingshi.example<br>工作日受理时间：09:30 – 18:30</p>
+    <div class="modal-actions">
+      <button class="btn small" type="button" id="sendIntent">已发送，复制邮箱</button>
+      <button class="btn small ghost" type="button" data-close>稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastTimer = null;
+  function toast(msg){
+    var el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('[data-filter]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var emptyTip = document.getElementById('workEmpty');
+  var searchInput = document.getElementById('workSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOK = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var kwOK = !kw || text.indexOf(kw) > -1;
+      var visible = catOK && kwOK;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var kw = (searchInput.value || '').trim();
+    toast(kw ? '已按“' + kw + '”筛选作品' : '已显示全部作品');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var num = parseInt(b.textContent, 10) || 0;
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.textContent = on ? num + 1 : num - 1;
+      toast(on ? '已点赞，感谢支持波涛影视' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已加入我的片单' : '已移出片单');
+    });
+  });
+
+  /* 弹窗 */
+  var activeModal = null;
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    m.classList.add('show');
+    activeModal = m;
+    var firstBtn = m.querySelector('[data-close]');
+    if(firstBtn) firstBtn.focus();
+  }
+  function closeModal(){
+    if(activeModal){
+      activeModal.classList.remove('show');
+      activeModal = null;
+    }
+  }
+  document.querySelectorAll('[data-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal(btn.dataset.modal); });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', closeModal);
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModal(); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); toast(okMsg); }
+    catch(err){ toast('复制失败，请手动复制地址'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    copyText(window.location.href.split('#')[0], '页面链接已复制到剪贴板');
+  });
+  document.getElementById('sendIntent').addEventListener('click', function(){
+    copyText('hello@botaoyingshi.example', '合作邮箱已复制，期待你的来信');
+    closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
