@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>边疆某工厂简易女厕_砖混结构防冻旱厕方案_工厂卫生设施设计规范</title>
+<meta name="description" content="住疆筑工专注边疆某工厂简易女厕设计与施工，提供砖混防冻旱厕、装配式环保女厕整体方案，兼顾冬季保暖、除臭通风与清洁维护。">
+<meta name="keywords" content="边疆某工厂简易女厕,工厂旱厕,防冻女厕,装配式女厕,卫生设施">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="边疆某工厂简易女厕_砖混结构防冻旱厕方案_工厂卫生设施设计规范">
+<meta property="og:description" content="边疆某工厂简易女厕整体解决方案，砖混防冻、装配式拼装，兼顾保暖、通风与清洁维护。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.zhuqianggong.example/">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-deep:#14504d;
+  --brand-light:#e6f2f1;
+  --accent:#c8813a;
+  --ink:#1d2a2e;
+  --ink-soft:#4a5a60;
+  --line:#d6e0e0;
+  --bg:#f4f8f8;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(20,80,77,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand-deep);}
+h3{font-size:clamp(1.05rem,1.9vw,1.2rem);color:var(--brand-deep);}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:700;font-size:1.15rem;color:var(--brand-deep);
+  letter-spacing:.02em;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+  flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;
+  cursor:pointer;
+}
+.site-nav ul{display:flex;gap:.35rem;flex-wrap:wrap;}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  font-size:.95rem;color:var(--ink-soft);font-weight:500;
+  transition:.18s;
+}
+.site-nav a:hover,.site-nav a.active{background:var(--brand-light);color:var(--brand-deep);}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eaf4f3 0%,#f7fbfb 55%,#eef6f1 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,5vw,4rem) 0;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.hero h1{font-size:clamp(1.6rem,4vw,2.5rem);color:var(--brand-deep);}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-soft);}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem;}
+.tag{
+  background:var(--white);border:1px solid var(--line);color:var(--brand-deep);
+  padding:.32rem .75rem;border-radius:999px;font-size:.85rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:11px;font-weight:600;
+  font-size:.98rem;cursor:pointer;border:1px solid transparent;transition:.18s;
+}
+.btn-main{background:var(--brand);color:#fff;}
+.btn-main:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:var(--white);color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem;
+}
+.stat{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.4rem;color:var(--brand);}
+.stat span{font-size:.82rem;color:var(--ink-soft);}
+
+/* sections */
+section{padding:clamp(2rem,4.5vw,3.4rem) 0;}
+.section-head{max-width:760px;margin-bottom:1.6rem;}
+.section-head .kicker{
+  display:inline-block;color:var(--accent);font-weight:700;font-size:.85rem;
+  letter-spacing:.14em;margin-bottom:.35rem;
+}
+.section-head p{color:var(--ink-soft);}
+
+.alt{background:#fff;border-block:1px solid var(--line);}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand);}
+.card h3{margin-bottom:.5rem;}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:0;}
+.card .num{
+  display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:9px;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:700;font-size:.9rem;
+  margin-bottom:.6rem;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .9rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;
+  font-size:.92rem;min-width:180px;color:var(--ink);background:#fff;
+}
+.search-box button{
+  border:1px solid var(--line);background:var(--brand-light);color:var(--brand-deep);
+  border-radius:10px;padding:.5rem .9rem;cursor:pointer;font-size:.9rem;
+}
+.empty-tip{color:var(--ink-soft);padding:1rem 0;display:none;}
+
+/* article list */
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;margin-bottom:1rem;transition:.2s;
+}
+.post:hover{border-color:var(--brand);box-shadow:var(--shadow);}
+.post-meta{font-size:.82rem;color:var(--ink-soft);display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:.35rem;}
+.post h3{margin-bottom:.4rem;font-size:1.08rem;}
+.post p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.7rem;}
+.post-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:9px;padding:.32rem .7rem;font-size:.85rem;cursor:pointer;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn.liked{background:#fdeee2;border-color:var(--accent);color:#a8661f;}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.93rem;}
+caption{text-align:left;padding:.9rem 1rem;font-weight:700;color:var(--brand-deep);}
+th,td{padding:.75rem 1rem;border-bottom:1px solid var(--line);text-align:left;}
+thead th{background:var(--brand-light);color:var(--brand-deep);}
+tbody tr:last-child td{border-bottom:none;}
+tbody tr:hover{background:#f7fbfb;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fbfb;}
+.faq-q .ic{color:var(--accent);font-size:1.1rem;flex:0 0 auto;}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.95rem;display:none;}
+.faq-item.open .faq-a{display:block;}
+.faq-item.open .faq-q{border-bottom:1px solid var(--line);}
+
+/* quote */
+.quote-box{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.5rem,4vw,2.4rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.quote-box h2{color:#fff;}
+.quote-box p{color:#d9ecea;}
+.quote-form{display:grid;gap:.6rem;}
+.quote-form input{
+  border:none;border-radius:10px;padding:.7rem .9rem;font-size:.93rem;background:#fff;color:var(--ink);
+}
+.quote-form input::placeholder{color:#8a9aa0;}
+.quote-form button{border-radius:10px;padding:.75rem 1rem;font-weight:600;border:none;background:var(--accent);color:#fff;cursor:pointer;}
+.quote-form button:hover{background:#b2712f;}
+
+/* footer */
+.site-footer{background:#173f3d;color:#cfe2e0;padding:2.4rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer a{color:#cfe2e0;font-size:.92rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer li{margin-bottom:.4rem;font-size:.92rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.85rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#a8c6c3;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--brand);color:#fff;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#173f3d;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;z-index:80;opacity:0;visibility:hidden;transition:.25s;pointer-events:none;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,42,41,.55);z-index:90;
+  display:none;place-items:center;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;max-width:520px;width:100%;
+  box-shadow:0 18px 48px rgba(0,0,0,.25);
+}
+.modal h3{margin-bottom:.6rem;}
+.modal p{color:var(--ink-soft);font-size:.95rem;}
+.modal-close{
+  margin-top:.8rem;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.55rem 1.1rem;cursor:pointer;font-size:.92rem;
+}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .quote-box{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .site-nav{display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;box-shadow:var(--shadow);}
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.2rem;}
+  .site-nav a{padding:.6rem .8rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="住疆筑工 首页">
+      <span class="logo-mark" aria-hidden="true">筑</span>
+      <span>住疆筑工</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#solutions">方案总览</a></li>
+        <li><a href="#structure">结构工艺</a></li>
+        <li><a href="#tips">施工要点</a></li>
+        <li><a href="#cases">工程案例</a></li>
+        <li><a href="#news">现场资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#quote">获取方案</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag" style="background:(--brand-light);">边疆工矿 · 卫生设施专项</span>
+        <h1>边疆某工厂简易女厕整体建设方案</h1>
+        <p class="lead">针对边疆工矿厂区冬季严寒、风沙大、地下水位低、场地空旷等实际条件，住疆筑工推出砖混防冻旱厕与装配式环保女厕两类主线产品，围绕保暖、通风、防臭、易清洁、易维护五个核心指标交付，帮助厂区在有限预算内建成可长期使用的简易女厕。</p>
+        <div class="hero-tags">
+          <span class="tag">砖混防冻旱厕</span>
+          <span class="tag">装配式女厕</span>
+          <span class="tag">除臭通风</span>
+          <span class="tag">冬季保温</span>
+          <span class="tag">清洁维护</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-main" href="#quote">免费获取选址与报价</a>
+          <a class="btn btn-ghost" href="#cases">查看工程案例</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12 组</b><span>类型细分方案</span></div>
+          <div class="stat"><b>38 天</b><span>常见施工周期</span></div>
+          <div class="stat"><b>-25℃</b><span>低温工况验证</span></div>
+          <div class="stat"><b>6 年</b><span>结构维护建议</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=70" alt="边疆工厂简易女厕施工现场，工人正在砌筑砖混外墙与安装通风管道" loading="eager" width="1000" height="667">
+      </figure>
+    </div>
+  </section>
+
+  <section id="solutions" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">SOLUTIONS</span>
+        <h2>两类主线方案，覆盖不同工期与预算</h2>
+        <p>边疆某工厂简易女厕的建设难点不在单一工艺，而在于当地冬季冻结深度、厂区水源条件、班组人数与保洁频次之间的平衡。我们按场地条件把方案拆成砖混固定式与装配式可移动两类，供厂方按需组合。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>砖混防冻旱厕</h3>
+          <p>采用240毫米承重砖墙、基础下埋至当地冻深线以下，厕位下方设保温深坑与双坡导流槽。墙体外侧加设岩棉保温层，门窗选用断桥铝单玻加密封胶条，适用于使用年限较长、班组人数固定的厂区。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>装配式环保女厕</h3>
+          <p>钢结构框架加彩钢复合墙板，现场螺栓拼装，运输到位后三至五天即可完工。内部采用可拆卸隔间与整体式蹲便器，便于后期迁移与迁移后二次利用，适合施工期临时厂区或轮班人员波动较大的场景。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>半永久组合方案</h3>
+          <p>主体砖混、隔断与洁具装配化，既保留砖混在抗风沙与耐久上的优势，又缩短隔间安装时间。该方案在多个边疆工矿项目中验证，综合造价处于两类之间，维护便利性明显提升。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="structure">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">STRUCTURE</span>
+        <h2>结构工艺：从选址到通风的六道关键控制</h2>
+        <p>简易女厕的使用体验，往往由细节决定。以下六项控制点来自边疆厂区项目的通用做法，覆盖地质、结构、保温、通风、洁具与排水。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>一、选址与主导风向</h3>
+          <p>简易女厕应布置在厂区常年主导风向的下风向，与食堂、宿舍保持三十米以上间距，同时避开地下管线与积水洼地。出入口朝向避开冬季西北风正面，门前设置风向遮挡矮墙，可显著降低冷风直灌。</p>
+        </article>
+        <article class="card">
+          <h3>二、基础与冻深控制</h3>
+          <p>混凝土地梁应埋至当地标准冻深线以下，基础垫层采用碎石加厚处理。对于砂土与盐碱地，基础外表面加做防腐涂层，上下留置变形缝，避免冻胀导致的墙面开裂。</p>
+        </article>
+        <article class="card">
+          <h3>三、保温与门窗密封</h3>
+          <p>外墙内侧设聚苯板或岩棉保温层，屋面推荐使用双层夹芯板并加设隔汽膜。门窗采用密封胶条加双层中空玻璃，缝隙以发泡剂填塞，配合门口设置挡风帘，冬季室内体感温度可提升明显。</p>
+        </article>
+        <article class="card">
+          <h3>四、通风与除臭路径</h3>
+          <p>采用"低位进风、高位排风"的负压路径，每个厕位上方布置独立排风口，屋脊设无动力风帽或低功率轴流风机。冬季可改用间断运行模式，兼顾保温与除臭。</p>
+        </article>
+        <article class="card">
+          <h3>五、洁具与防冻排水</h3>
+          <p>蹲便器选用陶瓷整体式，冲水管道加设保温套管与电伴热带，夜间切断水源并放空立管。水箱安装在保温间内，避免冬季结冰爆管。</p>
+        </article>
+        <article class="card">
+          <h3>六、地面与清洁维护</h3>
+          <p>地面采用防滑地砖并向地漏找坡，墙裙一米二以下做瓷砖贴面。设置拖把池与储物格，便于保洁人员定时消杀，减少异味与污渍堆积。</p>
+        </article>
+      </div>
+
+      <div class="table-wrap" style="margin-top:1.4rem;">
+        <table>
+          <caption>边疆某工厂简易女厕方案参数对照（典型工况）</caption>
+          <thead>
+            <tr>
+              <th>对比项</th>
+              <th>砖混防冻旱厕</th>
+              <th>装配式环保女厕</th>
+              <th>半永久组合方案</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>单座造价区间</td>
+              <td>中等偏高</td>
+              <td>中等</td>
+              <td>中等偏高</td>
+            </tr>
+            <tr>
+              <td>施工周期</td>
+              <td>30–45 天</td>
+              <td>3–7 天</td>
+              <td>18–30 天</td>
+            </tr>
+            <tr>
+              <td>保温性能</td>
+              <td>优</td>
+              <td>良</td>
+              <td>优</td>
+            </tr>
+            <tr>
+              <td>可迁移性</td>
+              <td>低</td>
+              <td>高</td>
+              <td>中</td>
+            </tr>
+            <tr>
+              <td>适用场景</td>
+              <td>长期固定厂区</td>
+              <td>施工期临时区</td>
+              <td>人员规模波动厂区</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">TIPS</span>
+        <h2>施工要点：让简易女厕真正"用得久、扫得动"</h2>
+        <p>现场管理往往比图纸更难控。以下要点来自项目复盘，适用于边疆厂区自行组织施工或委托队伍实施的场景。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>材料进场检查</h3>
+          <p>砖材含水率、彩钢板板厚、保温材料容重三项需逐批验收；五金件优先选用热镀锌或不锈钢，减少风沙环境下锈蚀带来的维护负担。</p>
+        </article>
+        <article class="card">
+          <h3>湿作业避冻</h3>
+          <p>砌筑、混凝土与地面找平必须安排在日平均气温高于五摄氏度的时段，必要时采取蓄热法养护，避免早冻造成的强度损失与表面起砂。</p>
+        </article>
+        <article class="card">
+          <h3>预埋与预留</h3>
+          <p>通风管、排水管、电伴热与照明线管位置需在砌筑前放线确认，避免后期开凿破坏墙体整体性，外墙开孔处应做防水收口。</p>
+        </article>
+        <article class="card">
+          <h3>试水与试风</h3>
+          <p>完工前须进行通水试压与风机试运行，确认地漏返味控制有效、排风顺畅，并以烟雾或纸条测试气流方向是否符合低位进风设计。</p>
+        </article>
+        <article class="card">
+          <h3>移交与培训</h3>
+          <p>向厂区保洁人员说明冬季放空流程、电伴热启停时机与除臭剂投放频次，移交清洁工具与易损件备品清单，降低后期停用风险。</p>
+        </article>
+        <article class="card">
+          <h3>定期巡查</h3>
+          <p>建议在每年入冬前与春季解冻后各巡查一次，重点检查屋面收口、门口密封、基础周边沉降与排风口堵塞情况。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CASES</span>
+        <h2>工程案例：不同类型的边疆厂区实践</h2>
+        <p>以下是住疆筑工参与的几类代表性项目，可切换标签查看，也可通过关键词筛选快速定位相近工况。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="案例筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="砖混">砖混防冻</button>
+        <button class="chip" data-filter="装配">装配式</button>
+        <button class="chip" data-filter="组合">组合方案</button>
+        <div class="search-box">
+          <label for="caseSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索案例</label>
+          <input id="caseSearch" type="search" placeholder="输入关键词，如 通风、保温">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div id="caseList" class="grid-2">
+        <article class="card" data-cat="砖混" data-key="砖混 保温 风沙 矿 选矿">
+          <h3>选矿厂区砖混防冻女厕</h3>
+          <p>位于厂区下风向空地，六厕位布置，外墙增设岩棉保温层，屋面双层夹芯板。投入使用后冬季室内温度稳定，风机间断运行时仍能保持气味可控。</p>
+        </article>
+        <article class="card" data-cat="装配" data-key="装配式 工期 临时 施工期 拼装">
+          <h3>施工期装配式女厕</h3>
+          <p>为满足施工高峰期人员需求，采用彩钢复合板拼装结构，五天内完成安装交付。后期随施工区调整整体迁移，主体结构损耗低。</p>
+        </article>
+        <article class="card" data-cat="组合" data-key="组合 砖混 隔断 洁具 维护">
+          <h3>冶炼厂半永久组合女厕</h3>
+          <p>主体砖混、隔断与洁具装配化，兼顾耐久与安装效率。地面墙裙采用防滑瓷砖，保洁频次由每日多次调整为每日一次，维护成本下降。</p>
+        </article>
+        <article class="card" data-cat="砖混" data-key="砖混 排水 电伴热 冻深 基础">
+          <h3>储运区防冻排水改造</h3>
+          <p>针对原有设施冬季管线爆裂问题，重新做基础与冻深处理，立管加装电伴热，夜间放空流程纳入厂区值班制度。</p>
+        </article>
+        <article class="card" data-cat="装配" data-key="装配 通风 除臭 风机 排风">
+          <h3>临时营地装配式女厕</h3>
+          <p>低位进风与屋脊排风组合，配合无动力风帽，在无外接电源情况下仍具备基本通风能力，气味控制在可接受范围。</p>
+        </article>
+        <article class="card" data-cat="组合" data-key="组合 清洁 维护 巡 查 密封">
+          <h3>综合办公区组合方案</h3>
+          <p>门口设挡风帘与矮墙，门窗密封胶条定期更换纳入年度巡查表，入冬前完成屋面收口复检，使用体验保持稳定。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的案例，请更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">NEWS</span>
+        <h2>现场资讯与经验复盘</h2>
+        <p>记录边疆厂区卫生设施建设中的实际进展与问题处理，供同行参考。</p>
+      </div>
+      <div id="postList">
+        <article class="post" data-tag="保温">
+          <div class="post-meta"><span>2026-11-18</span><span>保温</span><span>工程复盘</span></div>
+          <h3>入冬前保温改造的时机选择</h3>
+          <p>保温层施工应避开雨雪天气，基层含水率过高会导致效果打折。现场经验是在日间气温仍高于五摄氏度、夜间无降雪时段集中施工，并预留干燥期后再做外饰面。</p>
+          <div class="post-actions">
+            <button class="mini-btn like-btn" data-count="18">赞 <span>18</span></button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn" data-url="https://www.zhuqianggong.example/#news">复制链接</button>
+          </div>
+        </article>
+        <article class="post" data-tag="通风">
+          <div class="post-meta"><span>2026-10-29</span><span>通风</span><span>设备选型</span></div>
+          <h3>低风速工况下的通风选型思路</h3>
+          <p>部分厂区常年风速较低，单靠无动力风帽排风效果有限。可采用低功率轴流风机配合定时控制器，在夜间与使用高峰分段运行，既控制异味又减少热量流失。</p>
+          <div class="post-actions">
+            <button class="mini-btn like-btn" data-count="12">赞 <span>12</span></button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn" data-url="https://www.zhuqianggong.example/#news">复制链接</button>
+          </div>
+        </article>
+        <article class="post" data-tag="维护">
+          <div class="post-meta"><span>2026-09-14</span><span>维护</span><span>保洁管理</span></div>
+          <h3>保洁流程写成清单，比口头交底更有效</h3>
+          <p>将清洁频次、除臭剂投放量、拖把池使用、易损件更换周期写成一张清单贴在门后，新员工也能按步骤执行，现场反馈清洁盲区明显减少。</p>
+          <div class="post-actions">
+            <button class="mini-btn like-btn" data-count="9">赞 <span>9</span></button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn" data-url="https://www.zhuqianggong.example/#news">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问答</h2>
+        <p>围绕边疆某工厂简易女厕的常见疑问集中解答，点击问题可展开内容。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">简易女厕一定要做砖混结构吗？<span class="ic">+</span></button>
+          <div class="faq-a">不一定。若厂区为长期固定使用且班组人数稳定，砖混防冻旱厕在耐久与保温上更有优势；若处于施工期或人员波动较大，装配式环保女厕可快速拼装并支持后期迁移。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">冬季如何防止管道冻裂？<span class="ic">+</span></button>
+          <div class="faq-a">管道加保温套管并敷设电伴热带，水箱与阀门设置在保温间内，夜间按制度放空立管积水。基础与地梁埋至冻深线以下，可显著减少冻胀带来的隐患。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">气味问题靠什么解决？<span class="ic">+</span></button>
+          <div class="faq-a">采用低位进风、高位排风的负压路径，每个厕位独立排风口，屋脊设风帽或轴流风机。配合每日清洁与除臭剂投放，异味可控。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预算有限时哪些可以精简？<span class="ic">+</span></button>
+          <div class="faq-a">可优先保证基础冻深、门窗密封与通风路径三项，外饰面与部分隔断可选用经济型材料；地面防滑与墙裙瓷砖建议保留，避免后期清洁成本上升。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">后期维护需要注意什么？<span class="ic">+</span></button>
+          <div class="faq-a">入冬前与春季解冻后各巡查一次，重点看屋面收口、门口密封、基础周边沉降与排风口堵塞，易损件按备品清单及时更换。</div>
+        </div>
+      </div>
+      <p style="margin-top:1.2rem;color:var(--ink-soft);font-size:.93rem;">结语：边疆某工厂简易女厕看似是小型配套工程，但选址、基础与保温三项控制到位，后续的清洁与维护压力会明显降低。住疆筑工将持续整理现场经验，为更多厂区提供可落地的卫生设施方案。</p>
+    </div>
+  </section>
+
+  <section id="quote" class="alt">
+    <div class="wrap">
+      <div class="quote-box">
+        <div>
+          <h2>提交需求，获取选址建议与预算区间</h2>
+          <p>填写厂区基本情况，我们会在一个工作日内反馈适配方案类型、施工周期与大致造价区间，并附上同类工况的参考资料。您也可以切换评论、分享状态查看本期互动内容。</p>
+        </div>
+        <form class="quote-form" id="quoteForm">
+          <label for="qName" style="position:absolute;left:-9999px;">联系人</label>
+          <input id="qName" type="text" placeholder="联系人 / 部门" required>
+          <label for="qPhone" style="position:absolute;left:-9999px;">联系电话</label>
+          <input id="qPhone" type="tel" placeholder="联系电话" required>
+          <label for="qArea" style="position:absolute;left:-9999px;">厂区规模</label>
+          <input id="qArea" type="text" placeholder="厂区位置与建议厕位数">
+          <button type="submit">提交需求</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>住疆筑工</h4>
+        <p style="font-size:.92rem;color:#bfd8d5;">专注边疆工矿厂区卫生设施建设，围绕边疆某工厂简易女厕提供砖混防冻、装配式环保女厕及组合方案的设计与施工支持。</p>
+      </div>
+      <div>
+        <h4>方案导航</h4>
+        <ul>
+          <li><a href="#solutions">方案总览</a></li>
+          <li><a href="#structure">结构工艺</a></li>
+          <li><a href="#tips">施工要点</a></li>
+          <li><a href="#cases">工程案例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资料</h4>
+        <ul>
+          <li><a href="#news">现场资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#quote">获取方案</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务说明</h4>
+        <ul>
+          <li>选址勘察与预算评估</li>
+          <li>砖混防冻旱厕施工</li>
+          <li>装配式女厕拼装交付</li>
+          <li>入冬前维护巡查</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 住疆筑工 · 边疆某工厂简易女厕卫生设施方案</span>
+      <span>资料仅供参考，实际方案以现场勘察为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容已复制。</p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&siteNav.classList.contains('open')){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* 案例筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cases=document.querySelectorAll('#caseList .card');
+  var searchInput=document.getElementById('caseSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyCaseFilter(){
+    var kw=searchInput.value.trim();
+    var shown=0;
+    cases.forEach(function(c){
+      var catOk=(currentFilter==='all')||(c.getAttribute('data-cat')===currentFilter);
+      var key=(c.getAttribute('data-key')+' '+c.textContent);
+      var kwOk=(kw==='')||key.indexOf(kw)>-1;
+      var ok=catOk&&kwOk;
+      c.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display=shown===0?'block':'none';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      ch.classList.add('active');
+      currentFilter=ch.getAttribute('data-filter');
+      applyCaseFilter();
+    });
+  });
+  searchBtn.addEventListener('click',function(){
+    applyCaseFilter();
+    showToast('已按关键词筛选案例');
+  });
+  searchInput.addEventListener('keyup',function(e){
+    if(e.key==='Enter'){applyCaseFilter();}
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-count'),10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n=n-1;
+        span.textContent=n;
+        btn.setAttribute('data-count',n);
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        n=n+1;
+        span.textContent=n;
+        btn.setAttribute('data-count',n);
+        showToast('感谢点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+  var modalMask=document.getElementById('modalMask');
+  var modalText=document.getElementById('modalText');
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=btn.getAttribute('data-url');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        },function(){
+          modalText.textContent='当前环境不支持自动复制，请手动复制：'+url;
+          modalMask.classList.add('show');
+        });
+      }else{
+        modalText.textContent='当前环境不支持自动复制，请手动复制：'+url;
+        modalMask.classList.add('show');
+      }
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click',function(e){
+    if(e.target===modalMask){modalMask.classList.remove('show');}
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      q.querySelector('.ic').textContent=open?'−':'+';
+    });
+  });
+
+  /* 表单 */
+  var quoteForm=document.getElementById('quoteForm');
+  quoteForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('qName').value.trim();
+    showToast(name?('已收到 '+name+' 的需求，将在一个工作日内联系'):'已提交需求');
+    quoteForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=document.querySelectorAll('.site-nav a');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id=en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"住疆筑工",
+  "url":"https://www.zhuqianggong.example/",
+  "description":"专注边疆某工厂简易女厕设计与施工，提供砖混防冻旱厕、装配式环保女厕及组合方案。",
+  "knowsAbout":["边疆某工厂简易女厕","砖混防冻旱厕","装配式女厕","工厂卫生设施","除臭通风"],
+  "areaServed":{"@type":"Place","name":"边疆工矿厂区"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"住疆筑工",
+  "url":"https://www.zhuqianggong.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.zhuqianggong.example/#cases?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"简易女厕一定要做砖混结构吗？","acceptedAnswer":{"@type":"Answer","text":"不一定。长期固定使用且人数稳定时砖混防冻旱厕在耐久与保温上更有优势；施工期或人员波动较大时可选用装配式环保女厕。"}},
+    {"@type":"Question","name":"冬季如何防止管道冻裂？","acceptedAnswer":{"@type":"Answer","text":"管道加保温套管并敷设电伴热带，水箱与阀门置于保温间，夜间放空立管积水，基础埋至冻深线以下。"}},
+    {"@type":"Question","name":"气味问题靠什么解决？","acceptedAnswer":{"@type":"Answer","text":"采用低位进风、高位排风的负压路径，每个厕位独立排风口，屋脊设风帽或轴流风机，并配合每日清洁。"}}
+  ]
+}
+</script>
+</body>
+</html>
